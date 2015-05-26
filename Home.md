@@ -9,6 +9,7 @@ Deuxièmement, nous avons rajouté un capteur tactile à l'avant muni d'un amort
 Ensuite, nous avons crée le programme principal nommé “Programme B1” s'occupant des différents déplacements du robot. Il est constitué d'un déplacement à l'avant constant et d'une commutation effectuant différents mouvements lorsque certains capteurs sont activés : lorsque le capteur sensoriel est activé, le capteur ultrasons sur le port 2 se met en marche. Si la distance calulée par le capteur ultrasons est inférieure à 40 centimètres, alors le robot va effectuer une rotation de 90° dans le sens inverse du capteur ultrasons. Si la distance calculée par le capteur ultrasons est supérieure à 40 centimètres, alors le robot va effectuer une rotation de 90° dans le sens du capteur ultrasons. Après avoir effectué la rotation, le robot continuera une course en ligne droite avec 50% de l'alimentation delivrée dans les deux moteurs. Cette commutation se répètera chaque fois que le capteur sensoriel sera enfoncé.
 Quatrièmement, nous avons effectué un test dans un labyrinthe avec un angle de 90° vers la gauche. Le robot a réussi le test sans problème.
 Dernièrement, plusieurs tiges d'amortissage ont été testées pour déterminer celle qui serait la plus efficiente pour le labyrinthe. Après avoir modifié la tige, le robot a réussi a sortir d'un labyrinthe à plusieurs angles sans cul-de-sac avec aisance.
+
 March, the 27th 2015
 
 * First, we have modified the position of the ultrasound's captor which corresponds to the robot's head to be able to rotate it on the robot's right side. It will then be able to determine the distance between the captor and the wall. We know that the labyrinth has got 40 cm-wide hallways. So, if the distance between the two is less than 40 cm, this means that the found issue is a dead-end and so the robot can ignore that one. If the distance is greater than 40 cm, the robot will follow this issue's path and will do the neccessary maneuvers if it is a dead-end.
@@ -27,6 +28,7 @@ En premier lieu, nous avons effectué un test dans un labyrinthe avec un mur. Le
 Ensuite, nous avons testé le robot dans un labyrinthe avec un cul-de-sac. Le robot est retourné au point de départ ce qui signifie que le robot a échoué le test.
 Nous avons modifié le programme principal pour qu'il recule avant d'effectuer une rotation lorsque le capteur sensoriel est enfoncé. Nous avons aussi tenté de changer le moteur droit car il semblait manquer de puissance. Ce moteur a permis de stabiliser le mouvement rectiligne du robot mais il semble que cela ne résoud pas le probème des rotations trop brusques du robot qui le dévie de sa trajectoire.
 Enfin, nous avons démonté entièrement le robot afin de le reconstruire différement. Notre nouveau robot sera équipé d'une propulsion arrière à l'aide de deux moteurs fixés sur chaque roue. Les roues avant seront reliés à l'aide d'un châssis et ces roues seront pivotables. Le boitier de contrôle est installé par dessus les roues en inclinaison afin d'avoir un meilleur accès aux différents ports et câbles.
+
 April, the 10th 2015
 
 * At first, we made a test on a labyrinth with a wall. The robot did make a 180 degree rotation to get out of this dead end.
@@ -41,6 +43,7 @@ April, the 10th 2015
 
 Nous avons modifié le robot afin que ses roues avant soient mobiles et qu'ainsi elles puissent suivre le mouvement indiqué par les moteurs lors des différentes manœuvres effectuées. Cela a rendu le robot capable de se déplacer sur ses quatre roues et aussi stabilisé le robot dans l'ensemble.
 Par la suite, nous avons modifié le programme afin que le robot effectue ses manœuvres plus rapidement. Cela a accru la consommation d'énergie du robot mais ses performances ont été améliorées en conséquence.
+
 April, the 24th 2015
 
 * We modified the robot to make its front tires moving and so that they can follow the path given by the engines during the different maneuvers. This modification made the robot able to drive on its four wheels and also stabilized the robot overall.
@@ -55,6 +58,7 @@ Nous avons, par la suite, espacé les pièces du robot pour régler un problème
 Nous avons par la suite effectué un brainstorming pour résoudre les différents soucis restants comme le bon déplacement droit du robot, les mouvements rotatifs…
 De plus, nous avons pris des photographies et des captures d'écran de notre robot et de son programme principal pour avoir un aperçu visuel de notre travail sur cette page wiki.
 Nous sommes prêts pour la compétition NXT ! (peut être…)
+
 May, the 22nd 2015
 
 * We replaced the front tires with corner pieces to make the robot's maneuvers easier and more accurate.
